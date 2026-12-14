@@ -1,0 +1,6 @@
+{
+  "name": "FireRAW",
+  "description": "Câmera Android nativa com Camera2 RAW_SENSOR, C++20/NDK e pipeline de fotografia computacional otimizado para Xiaomi Redmi 12 4G.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

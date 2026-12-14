@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">FireRAW</string>
+    <string name="camera_permission_title">Acesso à Câmera Necessário</string>
+    <string name="camera_permission_rationale">O FireRAW utiliza a API Camera2 diretamente para capturar rajadas RAW de 10/12 bits, inspecionar sensores e salvar arquivos DNG sem interferência do pós-processamento padrão.</string>
+    <string name="grant_camera_permission">Permitir Câmera</string>
+    <string name="open_diagnostics">Diagnóstico Camera2</string>
+    <string name="diagnostics_title">Diagnóstico Camera2</string>
+    <string name="probe_aux_lenses">Sondar Lentes Ocultas (IDs 2, 3, 4)</string>
+    <string name="copy_diagnostics_report">Copiar JSON</string>
+    <string name="capture_shutter_cd">Disparar rajada</string>
+    <string name="switch_camera_cd">Alternar câmera</string>
+    <string name="open_settings_cd">Configurações de captura</string>
+    <string name="open_diagnostics_cd">Abrir diagnóstico Camera2</string>
+    <string name="back_cd">Voltar</string>
+    <string name="ae_af_lock_cd">Bloquear foco e exposição</string>
+    <string name="mode_natural">Natural 1x</string>
+    <string name="mode_night">Noite</string>
+    <string name="mode_zoom_sr">Zoom SR</string>
+    <string name="mode_pro">Pro</string>
+    <string name="notification_channel_processing">Processamento de Capturas</string>
+    <string name="notification_channel_processing_desc">Notificações discretas durante gravação de DNG, JPEG e metadados em segundo plano.</string>
+</resources>
